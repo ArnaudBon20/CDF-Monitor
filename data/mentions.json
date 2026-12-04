@@ -3418,5 +3418,61 @@
       "Contrôle fédéral des finances"
     ],
     "timestamp": "2026-12-02T21:51:07+00:00"
+  },
+  {
+    "source": "telegram",
+    "channel": "@insideparadeplatz",
+    "text": "Immo-Deal in Richterswil: Finanzkontrolle schlägt Alarm280’000.- Wertverlust – Kontrolleure fordern externe Aufarbeitung. Gemeinde-Präsi schweigt zu möglichen Interessenkonflikten. Im beschaulichen Richterswil am linken Zürichseeufer reihen sich schmucke Häuser aneinander, der Blick reicht bis in die Glarner Alpen. Ein paar Kurven weiter oben, in Samstagern, sorgt ein unscheinbarer Gewerbebau für politischen Zündstoff. An der Bruggetenstrasse 8 erwarb Richterswil 2023 …Read more...",
+    "url": "https://t.me/insideparadeplatz/9255",
+    "msg_id": "tg_insideparadeplatz_9255",
+    "keywords": [
+      "Finanzkontrolle"
+    ],
+    "timestamp": "2026-12-04T06:17:02+00:00"
+  },
+  {
+    "source": "rss",
+    "channel": "Google Alert CDF",
+    "text": "Loterie Romande à Genève : les millions manquent de <b>contrôles</b> - RTS\n... contrôles et de surveillance. Ce constat émane de la Cour des comptes, qui a enquêté à la demande du <b>Contrôle fédéral des finances</b> (CDF).",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.rts.ch/info/regions/geneve/2026/article/loterie-romande-a-geneve-les-millions-manquent-de-controles-29436442.html&ct=ga&cd=CAIyGmMwODIyYzJiMjE0MmU1Njk6Y29tOmZyOlVT&usg=AOvVaw1IPOYVLTvHT_CHA1qPzxx8",
+    "msg_id": "rss_Google Alert CDF_tag:google.com,2013:googlealerts/feed:4879567951671837889",
+    "keywords": [
+      "Contrôle fédéral des finances",
+      "CDF"
+    ],
+    "timestamp": "2026-12-03T19:09:12+00:00"
+  },
+  {
+    "source": "rss",
+    "channel": "Google Alert CDF",
+    "text": "Genève: 5 failles dans la gestion des fonds de la Loterie Romande - Blick\nCet audit a été mené en parallèle d'une enquête du <b>Contrôle fédéral des finances</b> sur la surveillance de l'affectation des bénéfices des jeux d'argent.",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.blick.ch/fr/suisse/romande/geneve-5-failles-dans-la-gestion-des-fonds-de-la-loterie-romande/b8c841m&ct=ga&cd=CAIyGmMwODIyYzJiMjE0MmU1Njk6Y29tOmZyOlVT&usg=AOvVaw3__FT0Qz46K3H0I9sBq05A",
+    "msg_id": "rss_Google Alert CDF_tag:google.com,2013:googlealerts/feed:5886413006292022573",
+    "keywords": [
+      "Contrôle fédéral des finances"
+    ],
+    "timestamp": "2026-12-03T18:58:32+00:00"
+  },
+  {
+    "source": "rss",
+    "channel": "Google Alert CDF",
+    "text": "Selon la Cour des comptes, la distribution des gains de la Loterie Romande doit être mieux ...\nPour savoir si cette mission est accomplie adéquatement, le <b>Contrôle fédéral des finances</b> diligente depuis un peu plus d'une année un audit&nbsp;...",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.letemps.ch/suisse/geneve/selon-la-cour-des-comptes-la-distribution-des-gains-de-la-loterie-romande-doit-etre-mieux-encadree-par-l-etat-de-geneve&ct=ga&cd=CAIyGmMwODIyYzJiMjE0MmU1Njk6Y29tOmZyOlVT&usg=AOvVaw0IFS2cN4sz-5z_YeIIO_fb",
+    "msg_id": "rss_Google Alert CDF_tag:google.com,2013:googlealerts/feed:13572490329951647181",
+    "keywords": [
+      "Contrôle fédéral des finances"
+    ],
+    "timestamp": "2026-12-03T18:42:02+00:00"
+  },
+  {
+    "source": "rss",
+    "channel": "Google Alert EFK",
+    "text": "Laut Rechnungshof muss der Kanton Genf die Verteilung der Gewinne der Loterie ...\nUm herauszufinden, ob diese Aufgabe angemessen erfüllt wird, führt die <b>Eidgenössische Finanzkontrolle</b> seit etwas mehr als einem Jahr eine Prüfung&nbsp;...",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.letemps.ch/de/schweiz/genf/laut-rechnungshof-muss-der-kanton-genf-die-verteilung-der-gewinne-der-loterie-romande-besser-beaufsichtigen&ct=ga&cd=CAIyGTUzZTlmZjc5N2JlM2UyNTM6ZnI6ZGU6VVM&usg=AOvVaw2iyl3XtdHG5QVeCxW--jQO",
+    "msg_id": "rss_Google Alert EFK_tag:google.com,2013:googlealerts/feed:14842224672218249971",
+    "keywords": [
+      "Eidgenössische Finanzkontrolle"
+    ],
+    "timestamp": "2026-12-03T19:30:33+00:00"
   }
 ]
