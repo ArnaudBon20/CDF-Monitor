@@ -3497,5 +3497,16 @@
       "EFK"
     ],
     "timestamp": "2026-12-08T14:57:24+00:00"
+  },
+  {
+    "source": "rss",
+    "channel": "Google Alert CDF",
+    "text": "Médicaments: Hurni veut interdire les ristournes - 24 Heures\n«Le <b>Contrôle fédéral des finances</b> a fait un amalgame entre paiement de formation, rabais sur des médicaments, escomptes et autres attributs financiers&nbsp;...",
+    "url": "https://www.google.com/url?rct=j&sa=t&url=https://www.24heures.ch/medicaments-hurni-veut-interdire-les-ristournes-921387327460&ct=ga&cd=CAIyGmMwODIyYzJiMjE0MmU1Njk6Y29tOmZyOlVT&usg=AOvVaw3Z442VBJyDgsDFFWZlEN_9",
+    "msg_id": "rss_Google Alert CDF_tag:google.com,2013:googlealerts/feed:3085933438753783981",
+    "keywords": [
+      "Contrôle fédéral des finances"
+    ],
+    "timestamp": "2026-12-09T05:43:06+00:00"
   }
 ]
